@@ -1,0 +1,121 @@
+﻿id,mask,tier,elements,name_en,name_vi
+1,3,2,FIRE + ICE,Thermal Shock,Sốc Nhiệt
+2,5,2,FIRE + WOODEN,Wildfire,Hỏa Lâm
+3,9,2,FIRE + WATER,Steam Eruption,Bạo Hơi
+4,17,2,FIRE + LIGHTNING,Plasma,Plasma
+5,33,2,FIRE + WIND,Inferno Cyclone,Hỏa Phong Bạo
+6,65,2,FIRE + EARTH,Magma,Dung Nham
+7,129,2,FIRE + LIGHT,Solar Flare,Nhật Diệm
+8,257,2,FIRE + DARKNESS,Hellfire,Hắc Viêm
+9,6,2,ICE + WOODEN,Frozen Grove,Băng Lâm
+10,10,2,ICE + WATER,Glacial Prison,Băng Ngục
+11,18,2,ICE + LIGHTNING,Cryo Storm,Lôi Băng
+12,34,2,ICE + WIND,Blizzard,Bão Tuyết
+13,66,2,ICE + EARTH,Crystal Formation,Tinh Thạch
+14,130,2,ICE + LIGHT,Sacred Frost,Thánh Băng
+15,258,2,ICE + DARKNESS,Void Frost,Hư Băng
+16,12,2,WOODEN + WATER,Verdant Bloom,Sinh Trưởng
+17,20,2,WOODEN + LIGHTNING,Thunderwood,Lôi Mộc
+18,36,2,WOODEN + WIND,Pollen Storm,Phấn Hoa Bạo
+19,68,2,WOODEN + EARTH,Nature's Wrath,Địa Mộc
+20,132,2,WOODEN + LIGHT,Sacred Garden,Thánh Lâm
+21,260,2,WOODEN + DARKNESS,Blighted Forest,Hủ Mộc
+22,24,2,WATER + LIGHTNING,Electroshock,Điện Thủy
+23,40,2,WATER + WIND,Tidal Cyclone,Thủy Long Quyển
+24,72,2,WATER + EARTH,Mudslide,Bùn Lũ
+25,136,2,WATER + LIGHT,Holy Spring,Thánh Tuyền
+26,264,2,WATER + DARKNESS,Abyssal Plague,Hắc Thủy
+27,48,2,LIGHTNING + WIND,Tempest,Lôi Bão
+28,80,2,LIGHTNING + EARTH,Magnetic Rupture,Từ Chấn
+29,144,2,LIGHTNING + LIGHT,Divine Thunder,Thần Lôi
+30,272,2,LIGHTNING + DARKNESS,Void Lightning,Hắc Lôi
+31,96,2,WIND + EARTH,Sandstorm,Sa Bão
+32,160,2,WIND + LIGHT,Celestial Wind,Thiên Phong
+33,288,2,WIND + DARKNESS,Shadow Gale,Ảnh Phong
+34,192,2,EARTH + LIGHT,Sacred Bastion,Thánh Thành
+35,320,2,EARTH + DARKNESS,Abyssal Rift,Hắc Địa
+36,384,2,LIGHT + DARKNESS,Eclipse,Nhật Thực
+37,7,3,FIRE + ICE + WOODEN,Frozen Inferno,Băng Hỏa Lâm
+38,11,3,FIRE + ICE + WATER,Thermal Cataclysm,Đại Hủy Diệt Nhiệt
+39,19,3,FIRE + ICE + LIGHTNING,Elemental Cataclysm,Hủy Diệt Nguyên Tố
+40,35,3,FIRE + ICE + WIND,Frozen Inferno Cyclone,Băng Hỏa Phong Bạo
+41,67,3,FIRE + ICE + EARTH,Volcanic Glacier,Hỏa Sơn Băng
+42,131,3,FIRE + ICE + LIGHT,Solar Frost,Nhật Quang Băng
+43,259,3,FIRE + ICE + DARKNESS,Abyssal Frostfire,Hắc Băng Viêm
+44,13,3,FIRE + WOODEN + WATER,Primordial Bloom,Nguyên Sinh Chi Hoa
+45,21,3,FIRE + WOODEN + LIGHTNING,Thunderflame Forest,Lôi Hỏa Lâm
+46,37,3,FIRE + WOODEN + WIND,Wildfire Tempest,Bão Lửa Rừng
+47,69,3,FIRE + WOODEN + EARTH,Magma Roots,Dung Nham Cổ Mộc
+48,133,3,FIRE + WOODEN + LIGHT,Sacred Sunwood,Thánh Nhật Mộc
+49,261,3,FIRE + WOODEN + DARKNESS,Blighted Inferno,Hắc Hỏa Hủ Lâm
+50,25,3,FIRE + WATER + LIGHTNING,Superheated Surge,Siêu Nhiệt Điện
+51,41,3,FIRE + WATER + WIND,Steam Typhoon,Bão Hơi Nước
+52,73,3,FIRE + WATER + EARTH,Volcanic Eruption,Núi Lửa Phun Trào
+53,137,3,FIRE + WATER + LIGHT,Sacred Steam,Thánh Hỏa Vụ
+54,265,3,FIRE + WATER + DARKNESS,Abyssal Boil,Hắc Thủy Sôi
+55,49,3,FIRE + LIGHTNING + WIND,Thunderfire Tempest,Lôi Hỏa Bão
+56,81,3,FIRE + LIGHTNING + EARTH,Magma Thunderquake,Lôi Địa Hỏa Chấn
+57,145,3,FIRE + LIGHTNING + LIGHT,Divine Plasma,Thần Quang Plasma
+58,273,3,FIRE + LIGHTNING + DARKNESS,Chaos Inferno,Hỗn Mang Hắc Viêm
+59,97,3,FIRE + WIND + EARTH,Volcanic Sandstorm,Hỏa Sa Bão
+60,161,3,FIRE + WIND + LIGHT,Solar Tempest,Nhật Quang Bão
+61,289,3,FIRE + WIND + DARKNESS,Hellstorm,Địa Ngục Phong Bạo
+62,193,3,FIRE + EARTH + LIGHT,Sacred Magma,Thánh Dung Nham
+63,321,3,FIRE + EARTH + DARKNESS,Abyssal Volcano,Hỏa Ngục Hắc Uyên
+64,385,3,FIRE + LIGHT + DARKNESS,Eclipse Flame,Nhật Thực Viêm
+65,14,3,ICE + WOODEN + WATER,Frozen Lifebloom,Băng Sinh Hoa
+66,22,3,ICE + WOODEN + LIGHTNING,Frostwood Thunder,Băng Lâm Lôi
+67,38,3,ICE + WOODEN + WIND,Frozen Pollen Storm,Băng Phấn Bạo
+68,70,3,ICE + WOODEN + EARTH,Crystal Forest,Tinh Thạch Lâm
+69,134,3,ICE + WOODEN + LIGHT,Sacred Frozen Garden,Thánh Băng Lâm
+70,262,3,ICE + WOODEN + DARKNESS,Abyssal Frozen Grove,Hắc Băng Lâm
+71,26,3,ICE + WATER + LIGHTNING,Frozen Thunderstorm,Băng Lôi Bạo
+72,42,3,ICE + WATER + WIND,Eternal Blizzard,Băng Giá Vĩnh Hằng
+73,74,3,ICE + WATER + EARTH,Glacial Quake,Băng Địa Chấn
+74,138,3,ICE + WATER + LIGHT,Divine Glacier,Thánh Băng Hà
+75,266,3,ICE + WATER + DARKNESS,Black Ice Abyss,Hắc Băng Uyên
+76,50,3,ICE + LIGHTNING + WIND,Arctic Thunder Tempest,Cực Địa Lôi Bão
+77,82,3,ICE + LIGHTNING + EARTH,Frozen Magnetic Rupture,Băng Từ Chấn
+78,146,3,ICE + LIGHTNING + LIGHT,Celestial Frostbolt,Thiên Băng Lôi
+79,274,3,ICE + LIGHTNING + DARKNESS,Void Thunderfrost,Hư Không Lôi Băng
+80,98,3,ICE + WIND + EARTH,Frozen Sandstorm,Băng Sa Bão
+81,162,3,ICE + WIND + LIGHT,Celestial Blizzard,Thiên Thánh Băng Bão
+82,290,3,ICE + WIND + DARKNESS,Void Tempest,Hư Không Băng Bạo
+83,194,3,ICE + EARTH + LIGHT,Sacred Crystal Fortress,Thánh Tinh Thành
+84,322,3,ICE + EARTH + DARKNESS,Abyssal Crystal Prison,Hắc Tinh Ngục
+85,386,3,ICE + LIGHT + DARKNESS,Eternal Eclipse Frost,Nhật Thực Băng
+86,28,3,WOODEN + WATER + LIGHTNING,Verdant Thunder,Lôi Sinh Mộc
+87,44,3,WOODEN + WATER + WIND,Nature's Tempest,Thiên Nhiên Bão
+88,76,3,WOODEN + WATER + EARTH,Worldroot,Thế Giới Cổ Mộc
+89,140,3,WOODEN + WATER + LIGHT,World Tree,Thế Giới Thụ
+90,268,3,WOODEN + WATER + DARKNESS,Corrupted Worldroot,Hủ Thực Cổ Mộc
+91,52,3,WOODEN + LIGHTNING + WIND,Thunderbloom Storm,Lôi Hoa Bạo
+92,84,3,WOODEN + LIGHTNING + EARTH,Ancient Thunderroot,Cổ Lôi Thụ
+93,148,3,WOODEN + LIGHTNING + LIGHT,Divine Verdant Thunder,Thánh Lôi Mộc
+94,276,3,WOODEN + LIGHTNING + DARKNESS,Abyssal Thunderwood,Hắc Lôi Mộc
+95,100,3,WOODEN + WIND + EARTH,Primordial Forest,Nguyên Thủy Sâm Lâm
+96,164,3,WOODEN + WIND + LIGHT,Celestial Bloom,Thiên Quang Hoa
+97,292,3,WOODEN + WIND + DARKNESS,Shadowthorn Tempest,Hắc Đằng Phong Bạo
+98,196,3,WOODEN + EARTH + LIGHT,Sacred Worldroot,Thánh Cổ Mộc
+99,324,3,WOODEN + EARTH + DARKNESS,Abyssal Root Plague,Hắc Địa Căn
+100,388,3,WOODEN + LIGHT + DARKNESS,Twilight Grove,Hoàng Hôn Thánh Lâm
+101,56,3,WATER + LIGHTNING + WIND,Storm Surge,Hải Lôi Bão
+102,88,3,WATER + LIGHTNING + EARTH,Stormquake,Lôi Địa Chấn
+103,152,3,WATER + LIGHTNING + LIGHT,Divine Storm,Thần Thánh Lôi Vũ
+104,280,3,WATER + LIGHTNING + DARKNESS,Abyssal Thunderstorm,Hắc Lôi Hải
+105,104,3,WATER + WIND + EARTH,Tidal Landslide,Thủy Thổ Đại Hồng
+106,168,3,WATER + WIND + LIGHT,Celestial Tide,Thiên Thủy Triều
+107,296,3,WATER + WIND + DARKNESS,Abyssal Maelstrom,Hắc Hải Tuyền Qua
+108,200,3,WATER + EARTH + LIGHT,Sacred Springfall,Thánh Tuyền Lưu
+109,328,3,WATER + EARTH + DARKNESS,Black Mud Abyss,Hắc Nê Uyên
+110,392,3,WATER + LIGHT + DARKNESS,Twilight Tide,Nhật Thực Thủy Triều
+111,112,3,LIGHTNING + WIND + EARTH,Thunder Sandstorm,Lôi Sa Bạo
+112,176,3,LIGHTNING + WIND + LIGHT,Celestial Thunderstorm,Thiên Lôi Bạo
+113,304,3,LIGHTNING + WIND + DARKNESS,Void Tempest,Hắc Lôi Phong Bạo
+114,208,3,LIGHTNING + EARTH + LIGHT,Celestial Judgment,Thiên Phạt
+115,336,3,LIGHTNING + EARTH + DARKNESS,Abyssal Magnetic Rift,Hắc Từ Liệt
+116,400,3,LIGHTNING + LIGHT + DARKNESS,Divine Annihilation,Thần Phạt Hư Không
+117,224,3,WIND + EARTH + LIGHT,Sacred Sandstorm,Thánh Sa Bão
+118,352,3,WIND + EARTH + DARKNESS,Abyssal Dust Vortex,Hắc Địa Phong
+119,416,3,WIND + LIGHT + DARKNESS,Eclipse Tempest,Nhật Thực Phong Bạo
+120,448,3,EARTH + LIGHT + DARKNESS,Duality Rupture,Song Nguyên Địa Chấn

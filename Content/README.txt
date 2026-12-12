@@ -1,0 +1,1 @@
+No custom binary Unreal assets are bundled. Generate /Game/Maps/L_ArcaneArena with Tools/CreateArenaMap.py or create an Empty Level in Unreal Editor. Runtime arena objects are spawned by ArcaneGameMode. Import final meshes, animations, sounds and Niagara systems here.

@@ -1,0 +1,3 @@
+PASS: project descriptor, 120 exact mask/name mappings, 36 skill names, header/include structure.
+NOTE: This is source/data validation only; Unreal compilation and gameplay are NOT verified.
+PASS: bilingual reaction table matches all 120 source design rows exactly.
